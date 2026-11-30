@@ -1,0 +1,65 @@
+{
+    "bootstrap_seed": 20261630,
+    "bootstrap_replicates": 1000,
+    "block_size_samples": 200,
+    "block_duration": 0.04,
+    "approximate_effective_blocks": 450.005,
+    "kl_em_point_estimate": 0.36584170084729567,
+    "kl_milstein_point_estimate": 0.18822990720694063,
+    "kl_em_ci_95": [
+        0.3557120292859144,
+        0.3861687265796889
+    ],
+    "kl_milstein_ci_95": [
+        0.18007225258404355,
+        0.20663602057036398
+    ],
+    "paired_difference_ci_95": [
+        0.16804154355575246,
+        0.18691443023154403
+    ],
+    "autocorrelation_times": {
+        "Reference": 4.6501388832372665,
+        "Tamed EM": 15.889264839976002,
+        "Tamed Milstein": 16.38524710672377
+    },
+    "bin_sensitivity": [
+        {
+            "bins": 60,
+            "kl_em": 0.3288792620684184,
+            "kl_milstein": 0.18912819836361688,
+            "difference": 0.1397510637048015
+        },
+        {
+            "bins": 80,
+            "kl_em": 0.3504731599070705,
+            "kl_milstein": 0.1881238304531675,
+            "difference": 0.162349329453903
+        },
+        {
+            "bins": 120,
+            "kl_em": 0.3631470867758655,
+            "kl_milstein": 0.1890524489667795,
+            "difference": 0.174094637809086
+        },
+        {
+            "bins": 160,
+            "kl_em": 0.36584170084729567,
+            "kl_milstein": 0.18822990720694063,
+            "difference": 0.17761179364035504
+        },
+        {
+            "bins": 240,
+            "kl_em": 0.36890557959400766,
+            "kl_milstein": 0.1852743914321763,
+            "difference": 0.18363118816183135
+        },
+        {
+            "bins": 320,
+            "kl_em": 0.36728254414589295,
+            "kl_milstein": 0.18381742621684333,
+            "difference": 0.18346511792904963
+        }
+    ],
+    "interpretation": "Conditional paired block-bootstrap uncertainty for one shared Brownian-path realization. Not a substitute for independent-seed replication."
+}
