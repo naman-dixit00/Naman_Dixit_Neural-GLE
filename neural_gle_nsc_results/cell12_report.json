@@ -1,0 +1,45 @@
+{
+  "train_rmse": 0.24938541650772095,
+  "train_mae": 0.19735446572303772,
+  "train_per_mode_rmse": [
+    0.22486653923988342,
+    0.31326740980148315,
+    0.19462226331233978
+  ],
+  "validation_rmse": 0.43636074662208557,
+  "validation_mae": 0.3404715359210968,
+  "validation_per_mode_rmse": [
+    0.1860213428735733,
+    0.6124863624572754,
+    0.40185636281967163
+  ],
+  "test_rmse": 0.7675492167472839,
+  "test_mae": 0.5872278213500977,
+  "test_per_mode_rmse": [
+    0.26146596670150757,
+    0.3909030556678772,
+    1.2434731721878052
+  ],
+  "experiment": 1,
+  "model": "Direct Neural GLE with diagonal Milstein",
+  "active_modes": [
+    4,
+    1,
+    2
+  ],
+  "memory_lags": 2,
+  "best_epoch": 267,
+  "best_validation_loss": 0.19059030711650848,
+  "milstein_rollout_rmse": 1.8797219073193072,
+  "rollout_repetitions": 30,
+  "dt_seconds": 20.0,
+  "train_transitions": 30,
+  "validation_transitions": 7,
+  "test_transitions": 7,
+  "residual_diffusion_initialization": [
+    0.05,
+    0.05,
+    0.04426274693938522
+  ],
+  "scientific_status": "Exploratory stochastic model. Short single-trajectory data limits robust drift, memory and diffusion identification."
+}
