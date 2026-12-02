@@ -1,0 +1,112 @@
+{
+    "dataset": "6D_Arp66b_NSC2_time_20_sec_per_frame.tif",
+    "tiff_axes": "TZCYX",
+    "tiff_shape": [
+        114,
+        15,
+        2,
+        317,
+        317
+    ],
+    "membrane_channel": 0,
+    "z_plane": 7,
+    "roi_xyxy": [
+        105,
+        245,
+        175,
+        290
+    ],
+    "initialization_coordinates_xy": [
+        [
+            115.0,
+            263.0
+        ],
+        [
+            124.0,
+            248.0
+        ],
+        [
+            135.0,
+            233.0
+        ],
+        [
+            146.0,
+            219.0
+        ],
+        [
+            156.0,
+            209.0
+        ],
+        [
+            165.0,
+            203.0
+        ],
+        [
+            173.0,
+            200.0
+        ],
+        [
+            182.0,
+            205.0
+        ],
+        [
+            193.0,
+            215.0
+        ],
+        [
+            205.0,
+            230.0
+        ],
+        [
+            220.0,
+            247.0
+        ],
+        [
+            235.0,
+            263.0
+        ]
+    ],
+    "tracking_method": "Background-corrected Sato bright-ridge response with open active-contour tracking.",
+    "background_sigma_pixels": 12.0,
+    "ridge_sigmas": [
+        1,
+        2,
+        3
+    ],
+    "ridge_scale": 16.34894561767578,
+    "active_contour": {
+        "alpha": 0.015,
+        "beta": 2.0,
+        "gamma": 0.01,
+        "w_line": 1.0,
+        "w_edge": 0.0,
+        "boundary_condition": "free",
+        "maximum_iterations": 250
+    },
+    "time_interval_seconds": 20.0,
+    "primary_window_frames": [
+        0,
+        45
+    ],
+    "audit_window_frames": [
+        46,
+        56
+    ],
+    "number_of_primary_frames": 46,
+    "number_of_contour_points": 100,
+    "coordinate_units": "pixels",
+    "xy_calibration": "not independently verified",
+    "geometry": "open, non-star-shaped interface",
+    "observable": "H(s,t)",
+    "reference_definition": "Frame T=0 tracked contour.",
+    "normal_definition": "Reference-curve unit normal.",
+    "photobleaching_correction": false,
+    "channel_1_used_for_segmentation": false,
+    "artificial_contour_closure": false,
+    "endpoint_exclusion_points": 3,
+    "quality_thresholds": {
+        "minimum_ridge_snr_review": 1.0,
+        "large_tracking_step_review_pixels": 8.0
+    },
+    "important_limitation": "Initial contour is an editable manually specified approximation based on the visual coordinate analysis. Automated tracking requires visual acceptance. H is a relative optical-interface displacement, not a direct mechanical stress or material property."
+}
