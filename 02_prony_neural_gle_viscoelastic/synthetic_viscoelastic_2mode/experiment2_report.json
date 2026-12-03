@@ -1,0 +1,113 @@
+{
+  "experiment": 2,
+  "benchmark_type": "synthetic nondimensional two-mode coupled viscoelastic system",
+  "proposal_equations_implemented": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    9
+  ],
+  "prony_terms": 2,
+  "state_dimension": 2,
+  "dt": 0.01,
+  "train_transitions": 9600,
+  "validation_transitions": 3200,
+  "test_transitions": 3200,
+  "best_epoch": 69,
+  "best_validation_objective": -10.450594902038574,
+  "learned_C": [
+    [
+      [
+        0.11982882022857666,
+        0.04970928654074669
+      ],
+      [
+        -0.039588943123817444,
+        0.09950980544090271
+      ]
+    ],
+    [
+      [
+        0.0697370395064354,
+        -0.02466406673192978
+      ],
+      [
+        0.034466203302145004,
+        0.05960147827863693
+      ]
+    ]
+  ],
+  "learned_gamma": [
+    0.7999547719955444,
+    1.7908540964126587
+  ],
+  "learned_omega": [
+    0.9987901449203491,
+    2.193596363067627
+  ],
+  "learned_Lambda": [
+    [
+      0.7295873165130615,
+      0.0
+    ],
+    [
+      0.019440289586782455,
+      0.8967589735984802
+    ]
+  ],
+  "learned_B": [
+    [
+      0.22026477754116058,
+      -0.0
+    ],
+    [
+      0.059419963508844376,
+      0.17964497208595276
+    ]
+  ],
+  "slr_coefficients_a0_a1_a3": [
+    [
+      -0.003107324481959343,
+      -0.9699416260335884,
+      -3.872366357277651e-13
+    ],
+    [
+      0.0192709001509949,
+      -0.219173877065303,
+      -5.069531577173368
+    ]
+  ],
+  "slr_constant_sigma": [
+    0.18274637440484687,
+    0.15131557025170814
+  ],
+  "joint_DKL_reference_vs_prony_nats": 0.21704651692329152,
+  "joint_DKL_reference_vs_slr_nats": 0.3994562809020622,
+  "marginal_DKL_mode1_reference_vs_prony_nats": 0.0434146452190317,
+  "marginal_DKL_mode2_reference_vs_prony_nats": 0.057468332842504764,
+  "marginal_DKL_mode1_reference_vs_slr_nats": 0.055221495718215205,
+  "marginal_DKL_mode2_reference_vs_slr_nats": 0.20463942750025726,
+  "runtime_N": [
+    400,
+    800,
+    1600,
+    3200
+  ],
+  "runtime_direct_history_seconds": [
+    0.027474438000353985,
+    0.07067588100107969,
+    0.22450634499909938,
+    0.7607772239989572
+  ],
+  "runtime_auxiliary_states_seconds": [
+    0.008676733501488343,
+    0.01707369900032063,
+    0.034847090500989,
+    0.07160764999935054
+  ],
+  "training_information": "Oracle-latent supervised calibration: simulator zc, zs and eta are used as training labels. Do not interpret as q-only latent-state recovery.",
+  "parameter_status": "Illustrative synthetic benchmark settings; not biological estimates and not numerical values prescribed by the proposal.",
+  "milstein_scope": "Diagonal multiplicative Sigma_w(q) in q uses componentwise Milstein; additive OU filter B dW2 is integrated with Euler-Maruyama."
+}
