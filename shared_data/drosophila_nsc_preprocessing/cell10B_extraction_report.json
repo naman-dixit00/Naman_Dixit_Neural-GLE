@@ -1,0 +1,59 @@
+{
+    "dataset": "6D_Arp66b_NSC2_time_20_sec_per_frame.tif",
+    "axes": "TZCYX",
+    "shape": [
+        114,
+        15,
+        2,
+        317,
+        317
+    ],
+    "membrane_channel": 0,
+    "z_planes_averaged": [
+        6,
+        7,
+        8
+    ],
+    "primary_window": [
+        0,
+        45
+    ],
+    "audit_window": [
+        46,
+        56
+    ],
+    "frame_interval_seconds": 20.0,
+    "roi_xyxy": [
+        105,
+        245,
+        175,
+        290
+    ],
+    "geometry": "open left-to-right interface",
+    "reference_curve": "T=0 DP-refined open interface.",
+    "tracking_method": "Bounded normal-ray dynamic programming using C0-derived Sato ridge evidence.",
+    "normal_displacement_bound_px": 15.0,
+    "maximum_interframe_displacement_px": 5.0,
+    "endpoint_condition": "fixed endpoints",
+    "maximum_adjacent_normal_offset_change_px": 3.0,
+    "photobleaching_correction": 0,
+    "channel_1_segmentation": 0,
+    "artificial_contour_closure": 0,
+    "xy_calibration": "Not verified; all measurements remain in pixels.",
+    "number_of_points": 100,
+    "primary_H_shape": [
+        46,
+        100
+    ],
+    "endpoint_exclusion_points": 3,
+    "endpoint_nan_handling": "First and last 3 contour samples are intentionally excluded from H statistics. Stored as NaN in NPZ and blank values in the pointwise CSV.",
+    "maximum_observed_abs_H_all_px": 3.0,
+    "maximum_observed_abs_H_primary_px": 3.0,
+    "maximum_valid_abs_H_px": 3.0,
+    "maximum_observed_interframe_displacement_px": 2.0000000000000053,
+    "minimum_inside_roi_fraction": 1.0,
+    "initial_seed_adjustment_max_px": 4.0000000000000036,
+    "mean_primary_ridge_score": 0.12382645807836366,
+    "low_ridge_response_frames": 0,
+    "interpretation": "H(s,t) is a normal displacement of an open optical interface relative to the DP-refined first-frame reference curve. It is not a direct measurement of mechanical stress or material viscosity."
+}

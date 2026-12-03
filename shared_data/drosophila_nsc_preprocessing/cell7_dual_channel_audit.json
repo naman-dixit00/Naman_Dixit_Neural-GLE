@@ -1,0 +1,39 @@
+{
+    "dataset": "6D_Arp66b_NSC2_time_20_sec_per_frame.tif",
+    "axes": "TZCYX",
+    "shape": [
+        114,
+        15,
+        2,
+        317,
+        317
+    ],
+    "channels": {
+        "0": "PLC\u03b4-PH-mCherry",
+        "1": "Arp66b-GFP"
+    },
+    "membrane_channel": 0,
+    "arp66b_channel": 1,
+    "time_indices": [
+        0,
+        28,
+        56,
+        85,
+        113
+    ],
+    "candidate_z_planes": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        14
+    ],
+    "frame_interval_seconds": 20.0,
+    "total_duration_seconds": 2260.0,
+    "sampling_frequency_hz": 0.05,
+    "nyquist_frequency_hz": 0.025,
+    "nyquist_limiting_period_seconds": 40.0,
+    "xy_calibration": "not independently verified",
+    "mip_usage": "visual anatomical localization only; not used for quantitative contour extraction"
+}
